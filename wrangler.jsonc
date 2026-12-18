@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "none",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aiautomationbasingstoke.co.uk/*",
+      "zone_name": "aiautomationbasingstoke.co.uk"
+    },
+    {
+      "pattern": "www.aiautomationbasingstoke.co.uk/*",
+      "zone_name": "aiautomationbasingstoke.co.uk"
+    }
+  ]
 }
